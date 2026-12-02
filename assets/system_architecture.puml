@@ -39,10 +39,10 @@ abstract class NonPipe {
 abstract class BasePipe {
   - left: BoundaryLink
   - right: BoundaryLink
-  - params: PipeParameters
-  - derived: PipeDerivedData
-  - state: PipeState
-  - initial_state: PipeState
+  # params: PipeParameters
+  # derived: PipeDerivedData
+  # state: PipeState
+  # initial_state: PipeState
   + left(): NonPipe*
   + right(): NonPipe*
   + update_boundaries(): void
